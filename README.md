@@ -1,6 +1,6 @@
 # Hi, I'm Coaglio :^)
 
-Penetration Tester focused on web security, Active Directory attacks and building small tools for my workflow.
+Web Pentester
 
 <p align="center">
   <img src="https://media.tenor.com/XEvJZjkSaR4AAAAM/h2di-raccoon-hide.gif" width="280" alt="Kenpachi">
@@ -9,12 +9,6 @@ Penetration Tester focused on web security, Active Directory attacks and buildin
 ## What I do
 - Pentesting
 - Study Offsec things
-
-## Interests
-- Web exploitation
-- AD security
-- EDR/AV Bypass
-- Code Obfuscation
 
 ## Where you can find me
 - LinkedIn: [coaglio](www.linkedin.com/in/coaglio)  
