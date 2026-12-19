@@ -3,7 +3,7 @@
 Penetration Tester focused on web security, Active Directory attacks and building small tools for my workflow.
 
 <p align="center">
-  <img src="https://media1.tenor.com/m/N8Cz-R_zFH4AAAAC/raccoon-raccoon-on-bed.gif" width="280" alt="Kenpachi">
+  <img src="https://media.tenor.com/XEvJZjkSaR4AAAAM/h2di-raccoon-hide.gif" width="280" alt="Kenpachi">
 </p>
 
 ## What I do
